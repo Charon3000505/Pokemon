@@ -48,36 +48,41 @@ class PokemonList extends StatelessWidget {
           ),
         ],
       ),
-      child: ListTile(
-        contentPadding: const EdgeInsets.fromLTRB(10, 8, 8, 8),
-        onTap: onTap,
-        leading: Hero(
-          tag: pokemon.name,
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(15),
-            child: Image.asset(
-              pokemon.image,
-              width: 67,
-              height: 67,
-              fit: BoxFit.cover,
+      child: Material(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(18),
+        clipBehavior: Clip.antiAlias,
+        child: ListTile(
+          contentPadding: const EdgeInsets.fromLTRB(10, 8, 8, 8),
+          onTap: onTap,
+          leading: Hero(
+            tag: pokemon.name,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(15),
+              child: Image.asset(
+                pokemon.image,
+                width: 67,
+                height: 67,
+                fit: BoxFit.cover,
+              ),
             ),
           ),
-        ),
-        title: Text(
-          pokemon.name,
-          style: TextStyle(
-            fontFamily: 'Poppins',
-            fontWeight: FontWeight.bold,
-            fontSize: 14,
+          title: Text(
+            pokemon.name,
+            style: const TextStyle(
+              fontFamily: 'Poppins',
+              fontWeight: FontWeight.bold,
+              fontSize: 14,
+            ),
           ),
-        ),
-        subtitle: TypeChip(type: type),
-        trailing: IconButton(
-          onPressed: onFavoriteTap,
-          icon: isFavorite
-              ? Icon(Icons.favorite)
-              : Icon(Icons.favorite_border_outlined),
-          color: isFavorite ? Colors.pink : Colors.grey,
+          subtitle: TypeChip(type: type),
+          trailing: IconButton(
+            onPressed: onFavoriteTap,
+            icon: isFavorite
+                ? const Icon(Icons.favorite)
+                : const Icon(Icons.favorite_border_outlined),
+            color: isFavorite ? Colors.pink : Colors.grey,
+          ),
         ),
       ),
     );

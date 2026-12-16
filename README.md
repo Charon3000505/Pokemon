@@ -2,6 +2,16 @@
 
 A new Flutter project.
 
+## Deploying to Vercel
+
+This repository is configured for Flutter Web deployments on Vercel. Import the
+repository into Vercel and keep the project root set to the repository root.
+Vercel will install the pinned Flutter SDK, build the release web app, and serve
+the output from `build/web`.
+
+The Vercel rewrite also sends app routes to `index.html`, so refreshing a route
+does not return a 404.
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.

@@ -76,8 +76,8 @@ flutter:
   fonts:
     - family: Pokemon_hollow
       fonts:
-        - asset: fonts/Pokemon_hollow.ttf
-        - asset: fonts/Pokemon_solid.ttf
+        - asset: fonts/Pokemon_Hollow.ttf
+        - asset: fonts/Pokemon_Solid.ttf
           weight: 900
   #   - family: Trajan Pro
   #     fonts:
